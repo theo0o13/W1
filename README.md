@@ -82,6 +82,20 @@ https://docs.google.com/document/d/1R_bArpdyWDk7oLt_Y6eFAooJNsrQ6vkbxEgePz7vyaA/
 The original code had Vector3.forward in place of transform.forward, so the Muskrat moved along a world direction instead of the direction it was facing.
 
 
+## W9
+
+### Activity 1
+
+https://docs.google.com/drawings/d/1KdSMfisJHSOCmnhWZA1Yf9HYNbidoKUdF6Uc06t3BdI/edit?usp=sharing
+
+
+## W10
+
+### Activity 1
+
+https://docs.google.com/document/d/1RMvFJ3vF1U_6E2B319fsPTbUVjm-BF2NW3zVoHywrJA/edit?usp=sharing
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
